@@ -1,32 +1,47 @@
-RELATORIO DO COLETOR STJ  -  02/12/2026 04:51
-codificacao: utf-8 | separador: ',' | total: 2381 precedentes | 22 colunas
+RELATORIO DO COLETOR STJ  -  03/12/2026 09:30
+codificacao: utf-8 | separador: ',' | total: 2383 precedentes | 22 colunas
 
 == POR TIPO ==
-  Tema Repetitivo: 1473
+  Tema Repetitivo: 1472
   Controvérsia: 830
   PUIL: 27
   IAC: 22
-  : 18
+  : 21
   SIRDR: 11
 
 == POR SITUACAO (agrupada) ==
   Julgado: 1192
-  Cancelado/Prejudicado: 537
+  Cancelado/Prejudicado: 539
   Vinculada a tema: 469
-  Aguardando julgamento: 148
-  Outros: 28
+  Aguardando julgamento: 146
+  Outros: 30
   Suspensão (SIRDR): 7
 
 == POR ORGAO ==
-  1ª Seção: 1299
-  2ª Seção: 522
+  1ª Seção: 1300
+  2ª Seção: 523
   3ª Seção: 369
   Corte Especial: 184
   (sem órgão): 7
 
-== NOVOS desde a ultima rodada: 0 ==
+== NOVOS desde a ultima rodada: 2 ==
+  [] 1492 | 1ª Seção | Outros
+  [] 1493 | 2ª Seção | Outros
 
-== MUDARAM desde a ultima rodada: 0 ==
+== MUDARAM desde a ultima rodada: 5 ==
+  [Controvérsia] 830 | 1ª Seção
+        - situacao: Pendente -> Cancelada
+  [Tema Repetitivo] 1129 | 1ª Seção
+        - situacao: Acórdão Publicado - RE Pendente -> Trânsito em Julgado
+  [Tema Repetitivo] 1285 | Corte Especial
+        - situacao: Acórdão Publicado -> Trânsito em Julgado
+  [Tema Repetitivo] 1322 | 1ª Seção
+        - situacao: Mérito Julgado -> Acórdão Publicado
+        - tese: alterada
+        - julgamento: (vazio) -> 2026-11-11
+        - publicacao: (vazio) -> 2026-12-02
+  [Tema Repetitivo] 1449 | 2ª Seção
+        - situacao: Afetado -> Cancelado
 
 == 2 EXEMPLOS REAIS (para conferirmos o conteudo) ==
 
