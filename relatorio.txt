@@ -1,4 +1,4 @@
-RELATORIO DO COLETOR STJ  -  07/12/2026 20:45
+RELATORIO DO COLETOR STJ  -  08/12/2026 18:53
 codificacao: utf-8 | separador: ',' | total: 2385 precedentes | 22 colunas
 
 == POR TIPO ==
