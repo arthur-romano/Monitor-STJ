@@ -1,4 +1,4 @@
-RELATORIO DO COLETOR STJ  -  12/12/2026 22:57
+RELATORIO DO COLETOR STJ  -  13/12/2026 22:46
 codificacao: utf-8 | separador: ',' | total: 2387 precedentes | 22 colunas
 
 == POR TIPO ==
@@ -24,48 +24,9 @@ codificacao: utf-8 | separador: ',' | total: 2387 precedentes | 22 colunas
   Corte Especial: 186
   (sem órgão): 7
 
-== NOVOS desde a ultima rodada: 2 ==
-  [] 1496 | 1ª Seção | Outros
-  [] 1497 | 3ª Seção | Outros
+== NOVOS desde a ultima rodada: 0 ==
 
-== MUDARAM desde a ultima rodada: 13 ==
-  [Controvérsia] 826 | 2ª Seção
-        - situacao: Pendente -> Em Afetação
-  [Controvérsia] 827 | 3ª Seção
-        - situacao: Pendente -> Em Afetação
-  [Tema Repetitivo] 1079 | 1ª Seção
-        - situacao: Acórdão Publicado -> Acórdão Publicado - RE Pendente
-  [Tema Repetitivo] 1080 | 1ª Seção
-        - situacao: Afetado - Possível Revisão de Tese -> Mérito Julgado
-        - tese: alterada
-  [Tema Repetitivo] 1251 | 1ª Seção
-        - situacao: Acórdão Publicado -> Acórdão Publicado - RE Pendente
-  [Tema Repetitivo] 1341 | 1ª Seção
-        - situacao: Em Julgamento -> Mérito Julgado
-        - tese: passou a ter texto
-        - julgamento: (vazio) -> 2026-12-09
-  [Tema Repetitivo] 1351 | 3ª Seção
-        - situacao: Em Julgamento -> Mérito Julgado
-        - tese: passou a ter texto
-        - julgamento: (vazio) -> 2026-12-09
-  [Tema Repetitivo] 1359 | 1ª Seção
-        - situacao: Em Julgamento -> Mérito Julgado
-        - tese: passou a ter texto
-        - julgamento: (vazio) -> 2026-12-09
-  [Tema Repetitivo] 1362 | 1ª Seção
-        - situacao: Afetado -> Mérito Julgado
-        - tese: passou a ter texto
-        - julgamento: (vazio) -> 2026-12-09
-  [Tema Repetitivo] 1369 | 1ª Seção
-        - situacao: Acórdão Publicado -> Acórdão Publicado - RE Pendente
-  [Tema Repetitivo] 1407 | 3ª Seção
-        - situacao: Afetado -> Em Julgamento
-  [Tema Repetitivo] 1427 | 1ª Seção
-        - situacao: Afetado -> Mérito Julgado
-        - tese: passou a ter texto
-        - julgamento: (vazio) -> 2026-12-09
-  [Tema Repetitivo] 1463 | 2ª Seção
-        - situacao: Afetado -> Em Julgamento
+== MUDARAM desde a ultima rodada: 0 ==
 
 == 2 EXEMPLOS REAIS (para conferirmos o conteudo) ==
 
