@@ -1,11 +1,11 @@
-RELATORIO DO COLETOR STJ  -  15/12/2026 04:32
-codificacao: utf-8 | separador: ',' | total: 2387 precedentes | 22 colunas
+RELATORIO DO COLETOR STJ  -  16/12/2026 01:43
+codificacao: utf-8 | separador: ',' | total: 2390 precedentes | 22 colunas
 
 == POR TIPO ==
   Tema Repetitivo: 1472
   Controvérsia: 830
+  : 28
   PUIL: 27
-  : 25
   IAC: 22
   SIRDR: 11
 
@@ -14,19 +14,28 @@ codificacao: utf-8 | separador: ',' | total: 2387 precedentes | 22 colunas
   Cancelado/Prejudicado: 541
   Vinculada a tema: 469
   Aguardando julgamento: 133
-  Outros: 36
+  Outros: 39
   Suspensão (SIRDR): 7
 
 == POR ORGAO ==
   1ª Seção: 1301
   2ª Seção: 523
-  3ª Seção: 370
+  3ª Seção: 373
   Corte Especial: 186
   (sem órgão): 7
 
-== NOVOS desde a ultima rodada: 0 ==
+== NOVOS desde a ultima rodada: 3 ==
+  [] 1498 | 3ª Seção | Outros
+  [] 1499 | 3ª Seção | Outros
+  [] 1500 | 3ª Seção | Outros
 
-== MUDARAM desde a ultima rodada: 0 ==
+== MUDARAM desde a ultima rodada: 3 ==
+  [Tema Repetitivo] 50 | Corte Especial
+        - situacao: Acórdão Publicado -> Trânsito em Julgado
+  [Tema Repetitivo] 51 | Corte Especial
+        - situacao: Acórdão Publicado -> Trânsito em Julgado
+  [Tema Repetitivo] 1228 | 1ª Seção
+        - situacao: Acórdão Publicado -> Acórdão Publicado - RE Pendente
 
 == 2 EXEMPLOS REAIS (para conferirmos o conteudo) ==
 
