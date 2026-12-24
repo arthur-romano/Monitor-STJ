@@ -1,4 +1,4 @@
-RELATORIO DO COLETOR STJ  -  23/12/2026 14:11
+RELATORIO DO COLETOR STJ  -  24/12/2026 14:11
 codificacao: utf-8 | separador: ',' | total: 2403 precedentes | 22 colunas
 
 == POR TIPO ==
@@ -24,14 +24,9 @@ codificacao: utf-8 | separador: ',' | total: 2403 precedentes | 22 colunas
   Corte Especial: 189
   (sem órgão): 7
 
-== NOVOS desde a ultima rodada: 1 ==
-  [] 1513 | 2ª Seção | Outros
+== NOVOS desde a ultima rodada: 0 ==
 
-== MUDARAM desde a ultima rodada: 1 ==
-  [Tema Repetitivo] 1362 | 1ª Seção
-        - situacao: Mérito Julgado -> Acórdão Publicado
-        - tese: alterada
-        - publicacao: (vazio) -> 2026-12-22
+== MUDARAM desde a ultima rodada: 0 ==
 
 == 2 EXEMPLOS REAIS (para conferirmos o conteudo) ==
 
